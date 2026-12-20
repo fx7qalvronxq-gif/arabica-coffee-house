@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.ico">
+    <meta name="description" content="Arabica Coffee House — лучший кофе и уютная атмосфера.">
+    <title>Меню — Arabica Coffee House</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:ital@1&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/menu.css">
+</head>
+
+<body id="top" data-page="menu">
+
+    <header class="header">
+        <div class="nav-wrap container">
+            <a class="logo" href="index.html" aria-label="Arabica Coffee House">
+                <div class="logo-mark">
+                    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="16" cy="16" r="14" stroke="#EFE9DD" stroke-width="1.6" />
+                        <path d="M16 9c-3 3-3 5-3 7a3 3 0 0 0 6 0c0-2 0-4-3-7Z" stroke="#EFE9DD" stroke-width="1.6"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="name">Arabica</span>
+                    <span class="sub">Coffee House</span>
+                </div>
+            </a>
+
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link" data-i18n="nav.about">О нас</a></li>
+                    <li><a href="menu.html" class="nav-link active" aria-current="page" data-i18n="nav.menu">Меню</a></li>
+                    <li><a href="locations.html" class="nav-link" data-i18n="nav.locations">Адреса</a></li>
+                    <li><a href="contacts.html" class="nav-link" data-i18n="nav.contacts">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-right">
+                <a href="menu.html#order" class="btn-order" data-i18n="btn.order">Заказать</a>
+                <div class="lang-wrap">
+                    <button class="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="Выбрать язык">RU</button>
+                    <ul class="lang-dropdown" role="menu" aria-label="Выбор языка">
+                        <li role="menuitem"><button data-lang="ru">Рус</button></li>
+                        <li role="menuitem"><button data-lang="en">Eng</button></li>
+                        <li role="menuitem"><button data-lang="tr">Tür</button></li>
+                    </ul>
+                </div>
+                <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+    <section class="page-intro container">
+        <span class="eyebrow" data-i18n="mn.eyebrow">Меню</span>
+        <h1 class="page-title" data-i18n="mn.title">Выберите<br><span class="hero-accent">свой вкус</span></h1>
+        <p class="page-lede" data-i18n="mn.lede">Нажмите на плюс, чтобы собрать заказ. Цены указаны в тенге.</p>
+    </section>
+
+    <div class="menu-layout container">
+        <div class="menu-categories">
+            <section class="menu-category">
+                <h2 class="menu-category-title" data-i18n="mn.c1">Кофе</h2>
+                <ul class="menu-list">
+                <li class="menu-item menu-item--photo" data-id="espresso" data-price="900">
+                    <img class="menu-photo" src="assets/images/drinks/espresso.webp" alt="" loading="lazy">
+                    <div class="menu-item-text"><h3 class="menu-name">Espresso</h3><p class="menu-desc" data-i18n="mi.espresso">Плотный, с шоколадными оттенками</p></div>
+                    <span class="menu-price">900 ₸</span>
+                    <button class="menu-add" type="button"><span aria-hidden="true">+</span><span class="visually-hidden" data-i18n="mn.add">Добавить в заказ</span></button>
+                </li>
+                <li class="menu-item" data-id="americano" data-price="1100">
+                    
+                    <div class="menu-item-text"><h3 class="menu-name">Americano</h3><p class="menu-desc" data-i18n="mi.americano">Мягкий чёрный кофе на каждый день</p></div>
+                    <span class="menu-price">1 100 ₸</span>
+                    <button class="menu-add" type="button"><span aria-hidden="true">+</span><span class="visually-hidden" data-i18n="mn.add">Добавить в заказ</span></button>
+                </li>
+                <li class="menu-item menu-item--photo" data-id="flat-white" data-price="1500">
+                    <img class="menu-photo" src="assets/images/drinks/flat-white.webp" alt="" loading="lazy">
+                    <div class="menu-item-text"><h3 class="menu-name">Flat White</h3><p class="menu-desc" data-i18n="mi.flat-white">Двойной эспрессо и бархатное молоко</p></div>
+                    <span class="menu-price">1 500 ₸</span>
+                    <button class="menu-add" type="button"><span aria-hidden="true">+</span><span class="visually-hidden" data-i18n="mn.add">Добавить в заказ</span></button>
+                </li>
+                <li class="menu-item menu-item--photo" data-id="cappuccino" data-price="1500">
+                    <img class="menu-photo" src="assets/images/drinks/cappuccino.webp" alt="" loading="lazy">
+                    <div class="menu-item-text"><h3 class="menu-name">Cappuccino</h3><p class="menu-desc" data-i18n="mi.cappuccino">Плотная пенка, ровный баланс</p></div>
+                    <span class="menu-price">1 500 ₸</span>
+                    <button class="menu-add" type="button"><span aria-hidden="true">+</span><span class="visually-hidden" data-i18n="mn.add">Добавить в заказ</span></button>
+                </li>
+                <li class="menu-item menu-item--photo" data-id="latte" data-price="1600">
+                    <img class="menu-photo" src="assets/images/drinks/latte.webp" alt="" loading="lazy">
+                    <div class="menu-item-text"><h3 class="menu-name">Latte</h3><p class="menu-desc" data-i18n="mi.latte">Много молока, нежный вкус</p></div>
+                    <span class="menu-price">1 600 ₸</span>
+                    <button class="menu-add" type="button"><span aria-hidden="true">+</span><span class="visually-hidden" data-i18n="mn.add">Добавить в заказ</span></button>
+                </li>
+                </ul>
+            </section>
+            <section class="menu-category">
+                <h2 class="menu-category-title" data-i18n="mn.c2">Холодные напитки</h2>
+                <ul class="menu-list">
+                <li class="menu-item" data-id="iced-latte" data-price="1700">
+                    
+                    <div class="menu-item-text"><h3 class="menu-name">Iced Latte</h3><p class="menu-desc" data-i18n="mi.iced-latte">Эспрессо, холодное молоко, лёд</p></div>
+                    <span class="menu-price">1 700 ₸</span>
+                    <button class="menu-add" type="button"><span aria-hidden="true">+</span><span class="visually-hidden" data-i18n="mn.add">Добавить в заказ</span></button>
+                </li>
+                <li class="menu-item" data-id="cold-brew" data-price="1600">
+                    
+                    <div class="menu-item-text"><h3 class="menu-name">Cold Brew</h3><p class="menu-desc" data-i18n="mi.cold-brew">Холодное заваривание, 14 часов</p></div>
+                    <span class="menu-price">1 600 ₸</span>
+                    <button class="menu-add" type="button"><span aria-hidden="true">+</span><span class="visually-hidden" data-i18n="mn.add">Добавить в заказ</span></button>
+                </li>
+                <li class="menu-item" data-id="espresso-tonic" data-price="1900">
+                    
+                    <div class="menu-item-text"><h3 class="menu-name">Espresso Tonic</h3><p class="menu-desc" data-i18n="mi.espresso-tonic">Тоник, эспрессо, долька апельсина</p></div>
+                    <span class="menu-price">1 900 ₸</span>
+                    <button class="menu-add" type="button"><span aria-hidden="true">+</span><span class="visually-hidden" data-i18n="mn.add">Добавить в заказ</span></button>
+                </li>
+                </ul>
+            </section>
+            <section class="menu-category">
+                <h2 class="menu-category-title" data-i18n="mn.c3">К кофе</h2>
+                <ul class="menu-list">
+                <li class="menu-item" data-id="croissant" data-price="1200">
+                    
+                    <div class="menu-item-text"><h3 class="menu-name" data-i18n="mi.croissant.n">Круассан</h3><p class="menu-desc" data-i18n="mi.croissant">Сливочное масло, хрустящая корочка</p></div>
+                    <span class="menu-price">1 200 ₸</span>
+                    <button class="menu-add" type="button"><span aria-hidden="true">+</span><span class="visually-hidden" data-i18n="mn.add">Добавить в заказ</span></button>
+                </li>
+                <li class="menu-item" data-id="cheesecake" data-price="2100">
+                    
+                    <div class="menu-item-text"><h3 class="menu-name" data-i18n="mi.cheesecake.n">Чизкейк</h3><p class="menu-desc" data-i18n="mi.cheesecake">Классический, с ванилью</p></div>
+                    <span class="menu-price">2 100 ₸</span>
+                    <button class="menu-add" type="button"><span aria-hidden="true">+</span><span class="visually-hidden" data-i18n="mn.add">Добавить в заказ</span></button>
+                </li>
+                <li class="menu-item" data-id="banana-bread" data-price="1400">
+                    
+                    <div class="menu-item-text"><h3 class="menu-name" data-i18n="mi.banana-bread.n">Банановый хлеб</h3><p class="menu-desc" data-i18n="mi.banana-bread">С грецким орехом, подаём тёплым</p></div>
+                    <span class="menu-price">1 400 ₸</span>
+                    <button class="menu-add" type="button"><span aria-hidden="true">+</span><span class="visually-hidden" data-i18n="mn.add">Добавить в заказ</span></button>
+                </li>
+                </ul>
+            </section>
+        </div>
+
+        <aside class="order" id="order">
+            <h2 class="order-title" data-i18n="or.title">Ваш заказ</h2>
+            <p class="order-empty" data-i18n="or.empty">Пока пусто. Начните с любимого напитка.</p>
+            <ul class="order-list"></ul>
+            <div class="order-total" hidden><span data-i18n="or.total">Итого</span><strong class="order-sum"></strong></div>
+            <button class="btn-order order-submit" type="button" data-i18n="or.submit" hidden>Оформить заказ</button>
+            <div role="status"><p class="demo-note order-done" data-i18n="or.done" hidden>Демо-режим: так выглядел бы принятый заказ. Он никуда не отправлен.</p></div>
+        </aside>
+    </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner container">
+            <div class="footer-nav-grid">
+                <div class="footer-block">
+                    <p class="footer-block-title" data-i18n="footer.nav.title">Навигация</p>
+                    <ul class="footer-list">
+                        <li><a href="index.html" data-i18n="nav.about">О нас</a></li>
+                        <li><a href="menu.html" data-i18n="nav.menu">Меню</a></li>
+                        <li><a href="locations.html" data-i18n="nav.locations">Адреса</a></li>
+                        <li><a href="contacts.html" data-i18n="nav.contacts">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-block">
+                    <p class="footer-block-title" data-i18n="footer.contact.title">Контакты</p>
+                    <ul class="footer-list">
+                        <li>+7 (700) 000-00-00</li>
+                        <li>Instagram</li>
+                        <li>WhatsApp</li>
+                        <li>Telegram</li>
+                    </ul>
+                </div>
+                <div class="footer-block">
+                    <p class="footer-block-title" data-i18n="footer.hours.title">График</p>
+                    <ul class="footer-list">
+                        <li data-i18n="footer.hours.daily">Ежедневно</li>
+                        <li data-i18n="footer.hours.time">09:00–23:00</li>
+                        <li data-i18n="footer.hours.countries">Казахстан, Турция</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom-line"></div>
+            <div class="footer-meta">
+                <p class="footer-meta-left" data-i18n="footer.copy">© 2026 Arabica Coffee House • Все права защищены</p>
+                <p class="footer-meta-concept" data-i18n="footer.concept">Концепт-проект для портфолио</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/i18n-pages.js"></script>
+    <script src="assets/js/navigation.js"></script>
+    <script src="assets/js/order.js"></script>
+</body>
+
+</html>

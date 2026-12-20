@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.ico">
+    <meta name="description" content="Arabica Coffee House — лучший кофе и уютная атмосфера.">
+    <title>О нас — Arabica Coffee House</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:ital@1&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/about.css">
+</head>
+
+<body id="top" data-page="about">
+
+    <header class="header">
+        <div class="nav-wrap container">
+            <a class="logo" href="index.html" aria-label="Arabica Coffee House">
+                <div class="logo-mark">
+                    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="16" cy="16" r="14" stroke="#EFE9DD" stroke-width="1.6" />
+                        <path d="M16 9c-3 3-3 5-3 7a3 3 0 0 0 6 0c0-2 0-4-3-7Z" stroke="#EFE9DD" stroke-width="1.6"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="name">Arabica</span>
+                    <span class="sub">Coffee House</span>
+                </div>
+            </a>
+
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active" data-i18n="nav.about">О нас</a></li>
+                    <li><a href="menu.html" class="nav-link" data-i18n="nav.menu">Меню</a></li>
+                    <li><a href="locations.html" class="nav-link" data-i18n="nav.locations">Адреса</a></li>
+                    <li><a href="contacts.html" class="nav-link" data-i18n="nav.contacts">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-right">
+                <a href="menu.html#order" class="btn-order" data-i18n="btn.order">Заказать</a>
+                <div class="lang-wrap">
+                    <button class="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="Выбрать язык">RU</button>
+                    <ul class="lang-dropdown" role="menu" aria-label="Выбор языка">
+                        <li role="menuitem"><button data-lang="ru">Рус</button></li>
+                        <li role="menuitem"><button data-lang="en">Eng</button></li>
+                        <li role="menuitem"><button data-lang="tr">Tür</button></li>
+                    </ul>
+                </div>
+                <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+    <section class="page-intro container about-intro">
+        <div>
+            <span class="eyebrow" data-i18n="ab.eyebrow">О нас</span>
+            <h1 class="page-title" data-i18n="ab.title">Ремесло,<br>которое <span class="hero-accent">видно</span><br>в чашке</h1>
+            <p class="page-lede" data-i18n="ab.lede">Arabica — это кофейня, где зерно, обжарка и руки бариста важны одинаково. Мы не торопим кофе и не торопим гостей.</p>
+        </div>
+        <img class="about-intro-photo" src="assets/images/interior/barista.webp" alt="Бариста готовит кофе на профессиональной кофемашине">
+    </section>
+
+    <section class="craft container">
+        <article class="craft-row">
+            <img class="craft-photo" src="assets/images/interior/beans.webp" alt="Мешок кофейных зёрен" loading="lazy">
+            <div class="craft-text">
+                <h2 class="craft-title" data-i18n="ab.s1.t">Зерно</h2>
+                <p class="craft-copy" data-i18n="ab.s1.d">Берём только арабику и покупаем её небольшими партиями. Так зерно не залёживается, а вкус остаётся живым от первой до последней чашки.</p>
+            </div>
+        </article>
+        <article class="craft-row">
+            <img class="craft-photo" src="assets/images/interior/roasting.webp" alt="Обжарка зерна" loading="lazy">
+            <div class="craft-text">
+                <h2 class="craft-title" data-i18n="ab.s2.t">Обжарка</h2>
+                <p class="craft-copy" data-i18n="ab.s2.d">Следим за временем, температурой и запахом. Средняя обжарка сохраняет сладость зерна и не прячет его характер за горечью.</p>
+            </div>
+        </article>
+        <article class="craft-row">
+            <img class="craft-photo" src="assets/images/interior/coffee.webp" alt="Эспрессо льётся в чашку" loading="lazy">
+            <div class="craft-text">
+                <h2 class="craft-title" data-i18n="ab.s3.t">Чашка</h2>
+                <p class="craft-copy" data-i18n="ab.s3.d">Помол настраиваем каждое утро, молоко взбиваем под каждый заказ. Вам остаётся самое приятное: сделать первый глоток.</p>
+            </div>
+        </article>
+    </section>
+
+    <section class="about-cta container">
+        <h2 class="about-cta-title" data-i18n="ab.cta.t">Остальное лучше попробовать.</h2>
+        <div class="about-cta-links">
+            <a class="link-arrow" href="menu.html" data-i18n="ab.cta.menu">Открыть меню</a>
+            <a class="link-arrow" href="locations.html" data-i18n="ab.cta.loc">Как нас найти</a>
+        </div>
+    </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner container">
+            <div class="footer-nav-grid">
+                <div class="footer-block">
+                    <p class="footer-block-title" data-i18n="footer.nav.title">Навигация</p>
+                    <ul class="footer-list">
+                        <li><a href="index.html" data-i18n="nav.about">О нас</a></li>
+                        <li><a href="menu.html" data-i18n="nav.menu">Меню</a></li>
+                        <li><a href="locations.html" data-i18n="nav.locations">Адреса</a></li>
+                        <li><a href="contacts.html" data-i18n="nav.contacts">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-block">
+                    <p class="footer-block-title" data-i18n="footer.contact.title">Контакты</p>
+                    <ul class="footer-list">
+                        <li>+7 (700) 000-00-00</li>
+                        <li>Instagram</li>
+                        <li>WhatsApp</li>
+                        <li>Telegram</li>
+                    </ul>
+                </div>
+                <div class="footer-block">
+                    <p class="footer-block-title" data-i18n="footer.hours.title">График</p>
+                    <ul class="footer-list">
+                        <li data-i18n="footer.hours.daily">Ежедневно</li>
+                        <li data-i18n="footer.hours.time">09:00–23:00</li>
+                        <li data-i18n="footer.hours.countries">Казахстан, Турция</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom-line"></div>
+            <div class="footer-meta">
+                <p class="footer-meta-left" data-i18n="footer.copy">© 2026 Arabica Coffee House • Все права защищены</p>
+                <p class="footer-meta-concept" data-i18n="footer.concept">Концепт-проект для портфолио</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/i18n-pages.js"></script>
+    <script src="assets/js/navigation.js"></script>
+</body>
+
+</html>

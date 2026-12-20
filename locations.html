@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.ico">
+    <meta name="description" content="Arabica Coffee House — лучший кофе и уютная атмосфера.">
+    <title>Адреса — Arabica Coffee House</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:ital@1&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/locations.css">
+</head>
+
+<body id="top" data-page="locations">
+
+    <header class="header">
+        <div class="nav-wrap container">
+            <a class="logo" href="index.html" aria-label="Arabica Coffee House">
+                <div class="logo-mark">
+                    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="16" cy="16" r="14" stroke="#EFE9DD" stroke-width="1.6" />
+                        <path d="M16 9c-3 3-3 5-3 7a3 3 0 0 0 6 0c0-2 0-4-3-7Z" stroke="#EFE9DD" stroke-width="1.6"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="name">Arabica</span>
+                    <span class="sub">Coffee House</span>
+                </div>
+            </a>
+
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link" data-i18n="nav.about">О нас</a></li>
+                    <li><a href="menu.html" class="nav-link" data-i18n="nav.menu">Меню</a></li>
+                    <li><a href="locations.html" class="nav-link active" aria-current="page" data-i18n="nav.locations">Адреса</a></li>
+                    <li><a href="contacts.html" class="nav-link" data-i18n="nav.contacts">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-right">
+                <a href="menu.html#order" class="btn-order" data-i18n="btn.order">Заказать</a>
+                <div class="lang-wrap">
+                    <button class="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="Выбрать язык">RU</button>
+                    <ul class="lang-dropdown" role="menu" aria-label="Выбор языка">
+                        <li role="menuitem"><button data-lang="ru">Рус</button></li>
+                        <li role="menuitem"><button data-lang="en">Eng</button></li>
+                        <li role="menuitem"><button data-lang="tr">Tür</button></li>
+                    </ul>
+                </div>
+                <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+
+    <section class="locations container">
+        <div class="location-row">
+            <div class="locations-intro">
+                <h1 class="locations-title" data-i18n="loc.title">Наши<br>адреса</h1>
+                <div class="locations-title-line"></div>
+                <p class="locations-lede" data-i18n="loc.lede">Каждая кофейня сохраняет фирменный стиль Arabica, но обладает собственной атмосферой.</p>
+            </div>
+
+            <div class="location-photo location-photo--01">
+                <span class="location-photo-accent"></span>
+                <img src="assets/images/locations/location1.webp" alt="Arabica Abylai Khan"
+                    onerror="this.style.display='none'">
+            </div>
+
+            <div class="location-info location-info--01">
+                <span class="location-number">01</span>
+                <h3 class="location-name">Arabica<br>Abylai Khan</h3>
+                <p class="location-hours">09:00 — 23:00</p>
+                <p class="location-address">
+                    <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 1.5c-2.6 0-4.7 2.1-4.7 4.7 0 3.5 4.7 8.3 4.7 8.3s4.7-4.8 4.7-8.3C12.7 3.6 10.6 1.5 8 1.5Z" stroke="currentColor" stroke-width="1.1"/>
+                        <circle cx="8" cy="6.2" r="1.7" stroke="currentColor" stroke-width="1.1"/>
+                    </svg>
+                    <span data-i18n="loc.address">пр. Абылай хана, 42</span>
+                </p>
+                <p class="location-desc" data-i18n="loc.desc">Современное пространство в самом центре города.</p>
+                <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Abylai+Khan+Avenue+42+Almaty" target="_blank" rel="noopener" data-i18n="loc.route">Построить маршрут</a>
+            </div>
+        </div>
+
+        <div class="locations-divider"></div>
+
+        <div class="branches">
+            <svg class="branches-line" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M100,50 L200,150 L300,50 L400,150 L500,50" />
+            </svg>
+
+            <div class="branches-text branches-text--start">
+                <h2 class="eyebrow" data-i18n="loc.g.eyebrow">Филиалы</h2>
+                <p data-i18n="loc.g.label">Ещё пять адресов в трёх городах.</p>
+            </div>
+
+            <figure class="branch branch--02">
+                <img src="assets/images/locations/branch-02.webp" alt="Угловая кофейня на вечернем проспекте" width="720" height="720" loading="lazy">
+                <figcaption>
+                    <span class="branch-number">02</span>
+                    <h3 class="branch-name">Dostyk</h3>
+                    <p class="branch-address" data-i18n="loc.b02">пр. Достык, Алматы</p>
+                    <p class="branch-hours">09:00 — 23:00</p>
+                </figcaption>
+            </figure>
+            <figure class="branch branch--03">
+                <img src="assets/images/locations/branch-03.webp" alt="Терраса кофейни на пешеходной улице" width="720" height="720" loading="lazy">
+                <figcaption>
+                    <span class="branch-number">03</span>
+                    <h3 class="branch-name">Panfilov</h3>
+                    <p class="branch-address" data-i18n="loc.b03">ул. Панфилова, Алматы</p>
+                    <p class="branch-hours">09:00 — 23:00</p>
+                </figcaption>
+            </figure>
+            <figure class="branch branch--04">
+                <img src="assets/images/locations/branch-04.webp" alt="Кофейня с высокими окнами зимним вечером" width="720" height="720" loading="lazy">
+                <figcaption>
+                    <span class="branch-number">04</span>
+                    <h3 class="branch-name">Kabanbay Batyr</h3>
+                    <p class="branch-address" data-i18n="loc.b04">пр. Кабанбай батыра, Астана</p>
+                    <p class="branch-hours">09:00 — 23:00</p>
+                </figcaption>
+            </figure>
+            <figure class="branch branch--05">
+                <img src="assets/images/locations/branch-05.webp" alt="Кофейня в старинном каменном доме" width="720" height="720" loading="lazy">
+                <figcaption>
+                    <span class="branch-number">05</span>
+                    <h3 class="branch-name">Galata</h3>
+                    <p class="branch-address" data-i18n="loc.b05">Галата, Стамбул</p>
+                    <p class="branch-hours">09:00 — 23:00</p>
+                </figcaption>
+            </figure>
+            <figure class="branch branch--06">
+                <img src="assets/images/locations/branch-06.webp" alt="Терраса кофейни с видом на Босфор" width="720" height="720" loading="lazy">
+                <figcaption>
+                    <span class="branch-number">06</span>
+                    <h3 class="branch-name">Üsküdar</h3>
+                    <p class="branch-address" data-i18n="loc.b06">Ускюдар, Стамбул</p>
+                    <p class="branch-hours">09:00 — 23:00</p>
+                </figcaption>
+            </figure>
+
+            <div class="branches-text branches-text--end">
+                <span class="eyebrow" data-i18n="loc.n.eyebrow">Атмосфера</span>
+                <p data-i18n="loc.n.text">Тёплый свет, аромат свежей обжарки и тихий гул кофемашины — детали, из которых складывается ощущение дома.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-inner container">
+            <div class="footer-nav-grid">
+                <div class="footer-block">
+                    <p class="footer-block-title" data-i18n="footer.nav.title">Навигация</p>
+                    <ul class="footer-list">
+                        <li><a href="index.html" data-i18n="nav.about">О нас</a></li>
+                        <li><a href="menu.html" data-i18n="nav.menu">Меню</a></li>
+                        <li><a href="locations.html" data-i18n="nav.locations">Адреса</a></li>
+                        <li><a href="contacts.html" data-i18n="nav.contacts">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-block">
+                    <p class="footer-block-title" data-i18n="footer.contact.title">Контакты</p>
+                    <ul class="footer-list">
+                        <li>+7 (700) 000-00-00</li>
+                        <li>Instagram</li>
+                        <li>WhatsApp</li>
+                        <li>Telegram</li>
+                    </ul>
+                </div>
+                <div class="footer-block">
+                    <p class="footer-block-title" data-i18n="footer.hours.title">График</p>
+                    <ul class="footer-list">
+                        <li data-i18n="footer.hours.daily">Ежедневно</li>
+                        <li data-i18n="footer.hours.time">09:00–23:00</li>
+                        <li data-i18n="footer.hours.countries">Казахстан, Турция</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom-line"></div>
+            <div class="footer-meta">
+                <p class="footer-meta-left" data-i18n="footer.copy">© 2026 Arabica Coffee House • Все права защищены</p>
+                <p class="footer-meta-concept" data-i18n="footer.concept">Концепт-проект для портфолио</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/i18n-pages.js"></script>
+    <script src="assets/js/navigation.js"></script>
+</body>
+
+</html>

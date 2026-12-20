@@ -1,0 +1,452 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.ico">
+    <meta name="description" content="Arabica Coffee House — лучший кофе и уютная атмосфера.">
+    <title>ArabicaCoffeeHouse.kz</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:ital@1&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+</head>
+
+<body id="top">
+
+    <header class="header">
+        <div class="nav-wrap container">
+            <a class="logo" href="index.html" aria-label="Arabica Coffee House">
+                <div class="logo-mark">
+                    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="16" cy="16" r="14" stroke="#EFE9DD" stroke-width="1.6" />
+                        <path d="M16 9c-3 3-3 5-3 7a3 3 0 0 0 6 0c0-2 0-4-3-7Z" stroke="#EFE9DD" stroke-width="1.6"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="name">Arabica</span>
+                    <span class="sub">Coffee House</span>
+                </div>
+            </a>
+
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active" aria-current="page" data-i18n="nav.about">О нас</a></li>
+                    <li><a href="menu.html" class="nav-link" data-i18n="nav.menu">Меню</a></li>
+                    <li><a href="locations.html" class="nav-link" data-i18n="nav.locations">Адреса</a></li>
+                    <li><a href="contacts.html" class="nav-link" data-i18n="nav.contacts">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-right">
+                <a href="menu.html#order" class="btn-order" data-i18n="btn.order">Заказать</a>
+                <div class="lang-wrap">
+                    <button class="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="Выбрать язык">RU</button>
+                    <ul class="lang-dropdown" role="menu" aria-label="Выбор языка">
+                        <li role="menuitem"><button data-lang="ru">Рус</button></li>
+                        <li role="menuitem"><button data-lang="en">Eng</button></li>
+                        <li role="menuitem"><button data-lang="tr">Tür</button></li>
+                    </ul>
+                </div>
+                <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-visual">
+            <img class="hero-photo" src="assets/images/hero/hero.webp"
+                alt="Чашка Arabica Coffee House с брызгами кофе и зёрнами" onerror="this.style.display='none'">
+        </div>
+
+        <div class="hero-content container">
+            <div class="hero-text">
+                <span class="eyebrow" data-i18n="hero.eyebrow">Premium coffee</span>
+                <h1 class="hero-title" data-i18n="hero.title">Кофе как<br><span class="hero-accent">искусство</span></h1>
+                <p class="hero-lede" data-i18n="hero.lede">
+                    Мы выбираем только лучшие зёрна
+                    и создаём кофе, в который
+                    влюбляются с первого глотка.
+                </p>
+
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="hero-stat-value">10+</span>
+                        <span class="hero-stat-label" data-i18n="hero.stat1.label">лет истории</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-value">6</span>
+                        <span class="hero-stat-label" data-i18n="hero.stat2.label">кофеен в сети</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-value">100%</span>
+                        <span class="hero-stat-label" data-i18n="hero.stat3.label">арабика</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            <a class="hero-scroll" href="#about-preview" aria-label="Прокрутить к следующему блоку">
+            <span class="hero-scroll-text" data-i18n="hero.scroll">Scroll</span>
+            <span class="hero-scroll-line"></span>
+        </a>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <section class="about-preview" id="about-preview">
+        <div class="about-preview-grid container">
+            <div class="about-preview-intro">
+                <span class="eyebrow" data-i18n="about.eyebrow">Наш подход</span>
+                <h2 class="about-preview-title" data-i18n="about.title">
+                    Кофе начинается<br>
+                    задолго до первого<br>
+                    <span class="hero-accent">глотка.</span>
+                </h2>
+
+                <div class="about-preview-copy">
+                    <p data-i18n="about.copy1">Мы верим, что кофейное искусство рождается из внимания к деталям и уважения к каждому этапу.</p>
+                    <p data-i18n="about.copy2">Мы работаем с проверенными поставщиками, отбираем только спелые зёрна и обжариваем их так, чтобы раскрыть их характер.</p>
+                    <p data-i18n="about.copy3">Наша цель &mdash; не просто сварить кофе, а создать атмосферу, в которую хочется возвращаться.</p>
+                </div>
+            </div>
+
+            <a class="link-arrow about-preview-link" href="about.html" data-i18n="about.link">Наша история</a>
+
+            <div class="about-preview-media">
+                <img loading="lazy" class="about-preview-photo" src="assets/images/interior/barista.webp"
+                    alt="Бариста готовит кофе на профессиональной кофемашине" onerror="this.style.display='none'">
+            </div>
+        </div>
+
+        <div class="about-preview-rule container"></div>
+
+        <div class="about-process-grid container">
+            <div class="about-process-photos">
+                <div class="process-item">
+                    <div class="process-media">
+                        <img loading="lazy" class="process-photo" src="assets/images/interior/beans.webp" alt="Отбор зёрен"
+                            onerror="this.style.display='none'">
+                    </div>
+                    <span class="process-caption" data-i18n="process.1.caption"><span class="process-num">01</span> / Отбор зёрен</span>
+                    <p class="process-desc" data-i18n="process.1.desc">Выбираем только спелые зёрна с лучших плантаций мира.</p>
+                </div>
+
+                <div class="process-item">
+                    <div class="process-media">
+                        <img loading="lazy" class="process-photo" src="assets/images/interior/roasting.webp"
+                            alt="Обжарка" onerror="this.style.display='none'">
+                    </div>
+                    <span class="process-caption" data-i18n="process.2.caption"><span class="process-num">02</span> / Обжарка</span>
+                    <p class="process-desc" data-i18n="process.2.desc">Обжариваем небольшими партиями, чтобы сохранить вкус и аромат.</p>
+                </div>
+
+                <div class="process-item">
+                    <div class="process-media">
+                        <img loading="lazy" class="process-photo" src="assets/images/interior/coffee.webp" alt="Приготовление"
+                            onerror="this.style.display='none'">
+                    </div>
+                    <span class="process-caption" data-i18n="process.3.caption"><span class="process-num">03</span> / Приготовление</span>
+                    <p class="process-desc" data-i18n="process.3.desc">Готовим каждый напиток с вниманием и любовью к делу.</p>
+                </div>
+            </div>
+
+            <blockquote class="about-quote">
+                <span class="about-quote-mark">&ldquo;</span>
+                <p class="about-quote-text" data-i18n="quote.text">Для нас важно не количество, а качество. Не спешка, а момент. Не просто
+                    напиток, а впечатление.</p>
+                <div class="about-quote-divider"></div>
+                <div class="about-quote-brand">
+                    <span class="about-quote-name">Arabica Coffee House</span>
+                    <span class="about-quote-since" data-i18n="quote.brand.since">since 2015</span>
+                </div>
+            </blockquote>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <section class="signature">
+        <div class="signature-top container">
+            <span class="eyebrow" data-i18n="signature.eyebrow">Signature</span>
+            <h2 class="signature-title" data-i18n="signature.title">
+                Вкус, который<br>
+                <span class="hero-accent">хочется помнить.</span>
+            </h2>
+        </div>
+
+        <div class="signature-columns container">
+            <p class="signature-text" data-i18n="signature.copy1">
+                Наша линейка — это подбор рецептов и сочетаний, продуманных для разных
+                вкусовых направлений: от ярких и свежих до мягких и сливочных. Мы
+                предлагаем как признанные классические позиции, так и сезонные
+                варианты, чтобы в меню было легко найти напиток под момент и настроение.
+            </p>
+            <p class="signature-text" data-i18n="signature.copy2">
+                Каждый напиток в меню имеет собственный характер и свою роль: есть
+                выбор для короткого перерыва, для неспешного утра или для долгой беседы.
+                Описание и рекомендации помогут понять, кому подходит тот или иной вкус.
+            </p>
+        </div>
+
+        <div class="signature-carousel container">
+            <div class="signature-row">
+                <div class="signature-connector"></div>
+
+                <div class="signature-item">
+                    <div class="signature-slot">
+                        <a class="signature-circle signature-circle--sm" href="assets/images/drinks/espresso.webp">
+                            <div class="signature-circle-inner">
+                                <img loading="lazy" class="signature-photo" src="assets/images/drinks/espresso.webp"
+                                    alt="Espresso" onerror="this.style.display='none'">
+                            </div>
+                        </a>
+                    </div>
+                    <span class="signature-name">Espresso</span>
+                    <p class="signature-desc" data-i18n="signature.desc1">Насыщенный вкус с шоколадными оттенками.</p>
+                </div>
+
+                <div class="signature-item">
+                    <div class="signature-slot">
+                        <a class="signature-circle signature-circle--lg" href="assets/images/drinks/latte.webp">
+                            <div class="signature-circle-inner">
+                                <img loading="lazy" class="signature-photo signature-photo--left"
+                                    src="assets/images/drinks/latte.webp" alt="Latte"
+                                    onerror="this.style.display='none'">
+                            </div>
+                        </a>
+                    </div>
+                    <span class="signature-name">Latte</span>
+                    <p class="signature-desc" data-i18n="signature.desc2">Нежная пенка и мягкий молочный вкус.</p>
+                </div>
+
+                <div class="signature-item">
+                    <div class="signature-slot">
+                        <a class="signature-circle signature-circle--sm" href="assets/images/drinks/flat-white.webp">
+                            <div class="signature-circle-inner">
+                                <img loading="lazy" class="signature-photo signature-photo--left signature-photo--soft"
+                                    src="assets/images/drinks/flat-white.webp" alt="Flat White"
+                                    onerror="this.style.display='none'">
+                            </div>
+                        </a>
+                    </div>
+                    <span class="signature-name">Flat White</span>
+                    <p class="signature-desc" data-i18n="signature.desc3">Бархатная текстура и мягкий, сливочный вкус.</p>
+                </div>
+
+                <div class="signature-item">
+                    <div class="signature-slot">
+                        <a class="signature-circle signature-circle--lg" href="assets/images/drinks/cappuccino.webp">
+                            <div class="signature-circle-inner">
+                                <img loading="lazy" class="signature-photo signature-photo--left signature-photo--cappuccino"
+                                    src="assets/images/drinks/cappuccino.webp" alt="Cappuccino"
+                                    onerror="this.style.display='none'">
+                            </div>
+                        </a>
+                    </div>
+                    <span class="signature-name">Cappuccino</span>
+                    <p class="signature-desc" data-i18n="signature.desc4">Плотная пенка и гармоничный баланс кофе и молока.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="signature-copy container">
+            <div class="signature-copy-column">
+                <h3 class="signature-copy-heading" data-i18n="signature.philosophy">Философия приготовления</h3>
+                <p class="signature-copy-text" data-i18n="signature.more1">Каждая чашка начинается задолго до момента подачи. Мы внимательно
+                    подбираем зерно, контролируем степень обжарки и настраиваем оборудование так, чтобы вкус раскрывался
+                    именно так, как задумано. Для нас кофе - это сочетание мастерства, точности и уважения к каждой
+                    детали.</p>
+                <a class="link-arrow" href="menu.html" data-i18n="signature.menu.link">Посмотреть меню</a>
+            </div>
+            <div class="signature-copy-column">
+                <h3 class="signature-copy-heading" data-i18n="signature.why">Почему гости возвращаются</h3>
+                <p class="signature-copy-text" data-i18n="signature.more2">Именно внимание к деталям делает каждый напиток узнаваемым. Независимо от
+                    того, выбираете ли вы насыщенный эспрессо, мягкий латте, бархатный флэт уайт или классический
+                    капучино - вы всегда получаете стабильный вкус, приготовленный с одинаковой заботой и качеством.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <section class="barista-section">
+        <div class="container">
+            <div class="barista-intro">
+                <span class="eyebrow" data-i18n="barista.eyebrow">НАША КОМАНДА</span>
+                <h2 class="barista-title" data-i18n="barista.title">Люди, которые создают атмосферу Arabica.</h2>
+                <p class="barista-lede" data-i18n="barista.lede">Команда Arabica превращает каждую чашку кофе в живое впечатление. Здесь не
+                    только знания, но и любовь к ритуалу, тёплое внимание к гостю и то самое настроение, которое
+                    остаётся с вами после визита.</p>
+            </div>
+
+            <div class="barista-grid">
+                <article class="barista-card">
+                    <div class="barista-photo">
+                            <img loading="lazy" class="barista-photo-img" src="assets/images/icons/barista1.jpg" alt="Артём Соколов">
+                    </div>
+                    <div class="barista-card-body">
+                        <span class="eyebrow" data-i18n="honor.board">Доска почёта</span>
+                            <h3 class="barista-card-title" data-i18n="barista.name1">Артём Соколов</h3>
+                        <p class="barista-card-subtitle" data-i18n="barista.role">Старший бариста</p>
+                        <p class="barista-card-meta" data-i18n="barista.meta.2018">в команде с 2018 года</p>
+                        <div class="barista-line"></div>
+                        <p class="barista-card-text" data-i18n="barista.card1.text">Артём ведёт команду в смене: он распределяет задачи, обучает и
+                            поддерживает бариста в сложных ситуациях. Его роль — сохранить ритм работы, помогать
+                            коллегам расти и обеспечивать уверенное управление сменой.</p>
+                        <ul class="barista-list">
+                            <li data-i18n="barista.card1.list1">Победитель внутреннего чемпионата по латте-арту</li>
+                            <li data-i18n="barista.card1.list2">Наставник новых бариста</li>
+                            <li data-i18n="barista.card1.list3">Любимый напиток — <span class="barista-fav">Flat White</span></li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="barista-card">
+                    <div class="barista-photo">
+                            <img loading="lazy" class="barista-photo-img" src="assets/images/icons/barista2.jpg" alt="Мария Лебедева">
+                    </div>
+                    <div class="barista-card-body">
+                        <span class="eyebrow" data-i18n="honor.board">Доска почёта</span>
+                        <h3 class="barista-card-title" data-i18n="barista.name2">Мария Лебедева</h3>
+                        <p class="barista-card-subtitle" data-i18n="barista.role">Старший бариста</p>
+                        <p class="barista-card-meta" data-i18n="barista.meta.2020">в команде с 2020 года</p>
+                        <div class="barista-line"></div>
+                        <p class="barista-card-text" data-i18n="barista.card2.text">Мария создаёт ту самую атмосферу, ради которой гости возвращаются
+                            снова. Она умеет найти подход к каждому человеку и делает всё, чтобы посещение кофейни
+                            оставило приятное впечатление.</p>
+                        <ul class="barista-list">
+                            <li data-i18n="barista.card2.list1">Лучший сервис по отзывам гостей</li>
+                            <li data-i18n="barista.card2.list2">Наставник новых сотрудников</li>
+                            <li data-i18n="barista.card2.list3">Любимый напиток — <span class="barista-fav">Cappuccino</span></li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="barista-card">
+                    <div class="barista-photo">
+                            <img loading="lazy" class="barista-photo-img" src="assets/images/icons/barista3.jpg" alt="Андрей Игрянов">
+                    </div>
+                    <div class="barista-card-body">
+                        <span class="eyebrow" data-i18n="honor.board">Доска почёта</span>
+                        <h3 class="barista-card-title" data-i18n="barista.name3">Андрей Игрянов</h3>
+                        <p class="barista-card-subtitle" data-i18n="barista.role">Старший бариста</p>
+                        <p class="barista-card-meta" data-i18n="barista.meta.2021">в команде с 2021 года</p>
+                        <div class="barista-line"></div>
+                        <p class="barista-card-text" data-i18n="barista.card3.text">Андрей организует работу смены и координирует команду в пиковые
+                            часы: планирует ресурсы, поддерживает коллег и решает оперативные задачи. Он отвечает за
+                            порядок в зале и за то, чтобы каждый сотрудник чувствовал поддержку в интенсивной работе.
+                        </p>
+                        <ul class="barista-list">
+                            <li data-i18n="barista.card3.list1">Лучший результат по скорости приготовления</li>
+                            <li data-i18n="barista.card3.list2">Контроль качества смены</li>
+                            <li data-i18n="barista.card3.list3">Любимый напиток — <span class="barista-fav">Espresso</span></li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+
+            <div class="barista-end-divider"></div>
+            <div class="barista-quote-wrap">
+                <p class="barista-quote" data-i18n="barista.quote">«Гости возвращаются не за ритуалом, а за тем теплом, которое создают люди
+                    вокруг чашки; в моменты, когда его не хватает, важно иметь место, куда хочется вернуться - Arabica
+                    Coffee House.»</p>
+                <p class="barista-quote-sign">Arabica Coffee House • <span class="barista-quote-sign-highlight">since
+                        2015</span></p>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <section class="final-thought">
+        <div class="final-thought-inner container">
+            <div class="final-thought-label" data-i18n="final.label">ФИЛОСОФИЯ ARABICA</div>
+            <h2 class="final-thought-hero" data-i18n="final.hero">Мы создаём место, где хороший кофе объединяет людей.</h2>
+
+            <div class="final-thought-columns">
+                <div class="final-thought-column">
+                    <p class="final-thought-column-title" data-i18n="final.idea.title">НАША ИДЕЯ</p>
+                    <p class="final-thought-column-copy" data-i18n="final.idea.copy">Мы верим, что атмосфера начинается
+                        не с мебели и не с музыки.
+                        Она рождается из людей,
+                        отношения к гостям,
+                        аромата свежего кофе
+                        и желания сделать чей-то день лучше.</p>
+                </div>
+                <div class="final-thought-column">
+                    <p class="final-thought-column-title" data-i18n="final.guest.title">ДЛЯ КАЖДОГО ГОСТЯ</p>
+                    <p class="final-thought-column-copy" data-i18n="final.guest.copy">Неважно, заходите ли вы впервые
+                        или стали частью нашей истории —
+                        в Arabica вас всегда встретят
+                        с вниманием, улыбкой и чашкой кофе,
+                        приготовленной именно для вас. С заботой,
+                        и спокойствием.</p>
+                </div>
+            </div>
+
+            <div class="final-thought-signature">
+                <h1 class="final-thought-brand">Arabica</h1>
+                <h2 class="final-thought-subbrand">Coffee House</h2>
+                <div class="final-thought-rule"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-inner container">
+            <div class="footer-nav-grid">
+                <div class="footer-block">
+                    <p class="footer-block-title" data-i18n="footer.nav.title">Навигация</p>
+                    <ul class="footer-list">
+                        <li><a href="index.html" data-i18n="nav.about">О нас</a></li>
+                        <li><a href="menu.html" data-i18n="nav.menu">Меню</a></li>
+                        <li><a href="locations.html" data-i18n="nav.locations">Адреса</a></li>
+                        <li><a href="contacts.html" data-i18n="nav.contacts">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-block">
+                    <p class="footer-block-title" data-i18n="footer.contact.title">Контакты</p>
+                    <ul class="footer-list">
+                        <li>+7 (700) 000-00-00</li>
+                        <li>Instagram</li>
+                        <li>WhatsApp</li>
+                        <li>Telegram</li>
+                    </ul>
+                </div>
+                <div class="footer-block">
+                    <p class="footer-block-title" data-i18n="footer.hours.title">График</p>
+                    <ul class="footer-list">
+                        <li data-i18n="footer.hours.daily">Ежедневно</li>
+                        <li data-i18n="footer.hours.time">09:00–23:00</li>
+                        <li data-i18n="footer.hours.countries">Казахстан, Турция</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom-line"></div>
+            <div class="footer-meta">
+                <p class="footer-meta-left" data-i18n="footer.copy">© 2026 Arabica Coffee House • Все права защищены</p>
+                <p class="footer-meta-concept" data-i18n="footer.concept">Концепт-проект для портфолио</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/i18n-pages.js"></script>
+    <script src="assets/js/navigation.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

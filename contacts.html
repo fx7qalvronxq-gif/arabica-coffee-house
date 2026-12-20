@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.ico">
+    <meta name="description" content="Arabica Coffee House — лучший кофе и уютная атмосфера.">
+    <title>Контакты — Arabica Coffee House</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:ital@1&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/contacts.css">
+</head>
+
+<body id="top" data-page="contacts">
+
+    <header class="header">
+        <div class="nav-wrap container">
+            <a class="logo" href="index.html" aria-label="Arabica Coffee House">
+                <div class="logo-mark">
+                    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="16" cy="16" r="14" stroke="#EFE9DD" stroke-width="1.6" />
+                        <path d="M16 9c-3 3-3 5-3 7a3 3 0 0 0 6 0c0-2 0-4-3-7Z" stroke="#EFE9DD" stroke-width="1.6"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="name">Arabica</span>
+                    <span class="sub">Coffee House</span>
+                </div>
+            </a>
+
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link" data-i18n="nav.about">О нас</a></li>
+                    <li><a href="menu.html" class="nav-link" data-i18n="nav.menu">Меню</a></li>
+                    <li><a href="locations.html" class="nav-link" data-i18n="nav.locations">Адреса</a></li>
+                    <li><a href="contacts.html" class="nav-link active" aria-current="page" data-i18n="nav.contacts">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-right">
+                <a href="menu.html#order" class="btn-order" data-i18n="btn.order">Заказать</a>
+                <div class="lang-wrap">
+                    <button class="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="Выбрать язык">RU</button>
+                    <ul class="lang-dropdown" role="menu" aria-label="Выбор языка">
+                        <li role="menuitem"><button data-lang="ru">Рус</button></li>
+                        <li role="menuitem"><button data-lang="en">Eng</button></li>
+                        <li role="menuitem"><button data-lang="tr">Tür</button></li>
+                    </ul>
+                </div>
+                <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="contacts container">
+        <div class="contacts-info">
+            <span class="eyebrow" data-i18n="ct.eyebrow">Контакты</span>
+            <h1 class="page-title" data-i18n="ct.title">Давайте<br><span class="hero-accent">на связи</span></h1>
+            <p class="page-lede" data-i18n="ct.lede">Забронировать стол, спросить о зерне или предложить идею: напишите, и мы ответим.</p>
+            <dl class="contacts-list">
+                <div><dt data-i18n="ct.phone">Телефон</dt><dd>+7 (700) 000-00-00</dd></div>
+                <div><dt data-i18n="ct.addr">Адрес</dt><dd data-i18n="loc.address">пр. Абылай хана, 42</dd></div>
+                <div><dt data-i18n="ct.hours">Часы работы</dt><dd data-i18n="ct.hours.v">Ежедневно, 09:00–23:00</dd></div>
+            </dl>
+        </div>
+
+        <form class="contacts-form" novalidate>
+            <div class="field">
+                <label for="f-name" data-i18n="ct.f.name">Ваше имя</label>
+                <input id="f-name" name="name" required aria-describedby="e-name" type="text" autocomplete="name">
+                <p class="field-error" id="e-name" data-i18n="ct.f.err" hidden>Заполните, пожалуйста, это поле.</p>
+            </div>
+            <div class="field">
+                <label for="f-contact" data-i18n="ct.f.contact">Телефон или email</label>
+                <input id="f-contact" name="contact" required aria-describedby="e-contact" type="text" autocomplete="email">
+                <p class="field-error" id="e-contact" data-i18n="ct.f.err" hidden>Заполните, пожалуйста, это поле.</p>
+            </div>
+            <div class="field">
+                <label for="f-msg" data-i18n="ct.f.msg">Сообщение</label>
+                <textarea id="f-msg" name="msg" required aria-describedby="e-msg" rows="4"></textarea>
+                <p class="field-error" id="e-msg" data-i18n="ct.f.err" hidden>Заполните, пожалуйста, это поле.</p>
+            </div>
+            <button class="btn-order" type="submit" data-i18n="ct.f.send">Отправить</button>
+            <div role="status"><p class="demo-note form-done" data-i18n="ct.f.done" hidden>Демо-режим: форма заполнена верно, но сообщение никуда не отправлено.</p></div>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner container">
+            <div class="footer-nav-grid">
+                <div class="footer-block">
+                    <p class="footer-block-title" data-i18n="footer.nav.title">Навигация</p>
+                    <ul class="footer-list">
+                        <li><a href="index.html" data-i18n="nav.about">О нас</a></li>
+                        <li><a href="menu.html" data-i18n="nav.menu">Меню</a></li>
+                        <li><a href="locations.html" data-i18n="nav.locations">Адреса</a></li>
+                        <li><a href="contacts.html" data-i18n="nav.contacts">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-block">
+                    <p class="footer-block-title" data-i18n="footer.contact.title">Контакты</p>
+                    <ul class="footer-list">
+                        <li>+7 (700) 000-00-00</li>
+                        <li>Instagram</li>
+                        <li>WhatsApp</li>
+                        <li>Telegram</li>
+                    </ul>
+                </div>
+                <div class="footer-block">
+                    <p class="footer-block-title" data-i18n="footer.hours.title">График</p>
+                    <ul class="footer-list">
+                        <li data-i18n="footer.hours.daily">Ежедневно</li>
+                        <li data-i18n="footer.hours.time">09:00–23:00</li>
+                        <li data-i18n="footer.hours.countries">Казахстан, Турция</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom-line"></div>
+            <div class="footer-meta">
+                <p class="footer-meta-left" data-i18n="footer.copy">© 2026 Arabica Coffee House • Все права защищены</p>
+                <p class="footer-meta-concept" data-i18n="footer.concept">Концепт-проект для портфолио</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/i18n-pages.js"></script>
+    <script src="assets/js/navigation.js"></script>
+    <script src="assets/js/contacts.js"></script>
+</body>
+
+</html>

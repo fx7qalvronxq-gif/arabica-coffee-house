@@ -1,0 +1,68 @@
+﻿body {
+  background: var(--color-black);
+  font-family: var(--font-sans);
+  color: var(--color-cream);
+}
+
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+.section-divider {
+  max-width: var(--container-width);
+  margin: var(--section-spacing) auto;
+  padding: 0 var(--container-padding);
+}
+
+.section-divider::after {
+  content: "";
+  display: block;
+  height: 1px;
+  background: var(--color-line);
+}
+
+@media (max-width: 900px) {
+  :root {
+    --container-padding: 24px;
+    --section-spacing: 48px;
+    --section-gap-inner: 40px;
+  }
+}
+
+/* the decorative lines on the home page reach past the edges */
+html { overflow-x: clip; }
+body { overflow-x: clip; }
+
+[hidden] { display: none !important; }
+
+:focus-visible {
+  outline: 2px solid var(--color-amber);
+  outline-offset: 4px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  :root {
+    --container-padding: 20px;
+    --section-spacing: 56px;
+    --header-height: 72px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
